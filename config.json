@@ -1,0 +1,40 @@
+{
+  "// INSTRUKCIJA": "Pakeisk žemiau esančius ID savo serverio ID reikšmėmis",
+
+  "staffRoleId": "1516444223891570796",
+  "ticketCategoryId": "1516444224747344018",
+  "logChannelId": "1516444225342799877",
+
+  "embedColor": "#5865F2",
+
+  "ticketCategories": [
+    {
+      "label": "Pagalba",
+      "value": "pagalba",
+      "description": "Bendri klausimai ir pagalba",
+      "emoji": "❓"
+    },
+    {
+      "label": "Mokėjimai",
+      "value": "mokejimai",
+      "description": "Mokėjimų klausimai ir problemos",
+      "emoji": "💳"
+    },
+    {
+      "label": "Pirkti",
+      "value": "pirkti",
+      "description": "Noriu nupirkti prekę",
+      "emoji": "🛒"
+    }
+  ],
+
+  "panelTitle": "📩 Pagalbos bilietų sistema",
+  "panelDescription": "",
+
+  "ticketWelcomeTitle": "🎫 Bilietas atidarytas",
+  "ticketWelcomeDescription": "Sveiki! Aprašykite savo problemą ir personalo narys netrukus jums padės.\n\n**Kategorija:** {category}\n**Bilieto savininkas:** {user}",
+
+  "ticketClosedDmMessage": "Jūsų bilietas **#{ticketNumber}** serveryje buvo uždarytas. Transkriptas pridėtas žemiau.",
+
+  "shipmentChannelId": "1529128584357351484"
+}
