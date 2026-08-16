@@ -81,3 +81,12 @@ client.login(process.env.DISCORD_TOKEN)
     console.error('Patikrinkite, ar DISCORD_TOKEN .env faile yra teisingas.');
     process.exit(1);
   });
+
+// ─── Render Web Service palaikymas (kad nestrigtų Deploy) ───
+const http = require('http');
+const port = process.env.PORT || 3000;
+http.createServer((req, res) => {
+  res.writeHead(200);
+  res.end('Discord botas veikia!');
+}).listen(port);
+console.log(`[SISTEMA] Netikras web serveris paleistas ant port'o ${port} (Render palaikymui)`);
